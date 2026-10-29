@@ -44,6 +44,7 @@ export class Column implements Init
 		switch (this.type.name) {
 			case 'date':
 			case 'datetime':
+				if ((typeof this.default === 'string') && /^0000-00-00(?: 00:00:00(?:\.0+)?)?$/.test(this.default)) return
 				if (!(this.default instanceof Date)) {
 					this.default = new Date(this.default)
 				}

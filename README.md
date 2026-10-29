@@ -20,6 +20,9 @@ npm i @itrocks/schema
 
 ## Usage
 
+Zero-date defaults (`0000-00-00` and `0000-00-00 00:00:00`) remain strings during column normalisation.
+They are not converted to invalid JavaScript `Date` objects. Introspected nullability is preserved for schema comparison.
+
 `@itrocks/schema` provides a small set of classes that describe the structure
 of a relational database in memory:
 
