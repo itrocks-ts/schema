@@ -464,3 +464,9 @@ new Table(name: string, init?: {
   `@itrocks/mysql-to-schema`.
 - **Derive schemas from TypeScript models** with `@itrocks/reflect-to-schema`,
   then refine or inspect the result with the classes in this package.
+
+## JSON schema metadata
+
+`Type` accepts `json`. `IndexKey.json` describes the source column's JSON path, scalar type and whether it is
+multi-valued. A path segment `*` denotes collection elements. Dialect adapters turn this neutral metadata into SQL.
+`IndexKey.expression` preserves an introspected functional key for schema comparison and rendering.

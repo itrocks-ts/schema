@@ -1,3 +1,4 @@
+import type { JsonTypeName } from './json'
 
 interface Init
 {
@@ -12,7 +13,7 @@ interface Init
 }
 
 export type TypeName = 'bit' | 'boolean' | 'blob' | 'date' | 'datetime' | 'decimal' | 'enum' | 'float' | 'integer'
-	| 'set' | 'string' | 'time' | 'timestamp' | 'year'
+	| JsonTypeName | 'set' | 'string' | 'time' | 'timestamp' | 'year'
 
 export class Type implements Init
 {
